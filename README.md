@@ -11,6 +11,7 @@ Created by Jessica Breen, Geospatial Research Lab, American University.
 | [`small_joys_zine_final.pdf`](small_joys_zine_final.pdf) | The Small Joys zine with the campus map, ready to print (2 pages, US Letter, landscape) |
 | [`small_joys_zine_nomap.pdf`](small_joys_zine_nomap.pdf) | The same zine without the map, for adapting to another campus or place |
 | [`Mapping Small Joys Instructor Facilitation Guide.md`](Mapping%20Small%20Joys%20Instructor%20Facilitation%20Guide.md) | Instructor guide: timing, materials, a framing script, and a six-stage discussion sequence with prompts and advice for hard moments |
+| [`docs/`](docs/) and [`apps-script/Code.gs`](apps-script/Code.gs) | A collaborative web map for the GIS lab: students draw points, lines and polygons on one shared map, backed by a Google Sheet that serves as the attribute table. Setup in [`Web map setup.md`](Web%20map%20setup.md) |
 
 ## Running the exercise
 
