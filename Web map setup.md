@@ -14,8 +14,10 @@ Until you connect a sheet, the map runs in **demo mode** with sample data, and e
 ### 1. Make the Google Sheet
 
 1. Create a new Google Sheet, for example "Small Joys class data".
-2. Add a tab for each layer: `Group A`, `Group B`, `Group C`, `Group D`, `Group E`, `Class`.
-3. Leave row 1 empty for now, or type in starting field names. Groups will fill in their own during the lab.
+2. Add a tab for each layer. There are two ways to set this up:
+   - **One class layer (simplest):** a single `Class` tab. Students draw each joy and fill in its attributes on one shared map, which is how most GIS work happens. If groups build attribute tables first, give them tabs named `_Group A`, `_Group B` and so on. The `_` keeps those tabs off the map. With only one layer, the map hides the Layer menu and the "Show all layers" checkbox.
+   - **A layer per group:** tabs named `Group A` … `Group E` plus `Class`. Each group draws its own layer, and **Show all layers** puts them side by side for comparison (see "Running it in class").
+3. Leave row 1 empty for now, or type in starting field names. Students can fill in their own during the lab.
 
 ### 2. Add the script
 
@@ -147,6 +149,8 @@ The map page's check can be bypassed by anyone who knows how. To make the sheet 
 Don't edit the `geometry` column by hand. It holds each shape as GeoJSON text.
 
 ## Running it in class
+
+The steps below are for the layer-per-group setup. With a single `Class` layer, students just draw and fill in attributes, and the comparison step happens in the group attribute tables instead.
 
 **Group stage.** Each group picks its tab from the **Layer** menu and draws its 20 joys. The drawing tools are on the left of the map: marker (point), line and polygon. The map checks for classmates' edits every 15 seconds, and **Refresh** checks right away.
 
