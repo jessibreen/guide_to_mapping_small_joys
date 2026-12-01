@@ -120,6 +120,20 @@ Students can switch basemaps from the **Basemap** menu in the top bar. Each stud
 
 It's worth a quick look in class at how closely the scan lines up with the basemap. The mismatch is the georeferencing error, and where students choose to trace (the scan or the "real" building underneath) is another place where a person is making the data.
 
+## Limiting where students can map
+
+To keep shapes on or near campus, set a box in `docs/config.js`:
+
+```js
+editBounds: [[38.9310, -77.0965], [38.9490, -77.0780]],   // [[south, west], [north, east]]
+```
+
+The map then shades everything outside the box, outlines it with a dashed line, and stops students from panning far away. A point, line or polygon with any part outside the box is rejected with a message explaining why. That includes reshaping an existing shape so it crosses the edge.
+
+To find the numbers, right-click a spot on Google Maps or OpenStreetMap to copy its latitude and longitude. Use the south-west corner of the area you want, then the north-east corner.
+
+The map page's check can be bypassed by anyone who knows how. To make the sheet reject outside shapes as well, set `EDIT_BOUNDS` near the top of the Apps Script to the same box, then redeploy (**Deploy > Manage deployments > Edit > New version**).
+
 ## Setting up fields (the attribute table)
 
 - **Field names go in row 1** of a tab, to the right of the grey `fid`, `geom_type` and `geometry` columns. The script adds those three columns itself. Students can rename, add or delete fields at any time; they show up on the map after the next refresh.
